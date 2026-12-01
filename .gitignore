@@ -1,0 +1,14 @@
+# Virtual environment (recreate it with: pip install -r requirements.txt)
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Left behind only if a benchmark run is interrupted (my_project.py renames it to
+# raw.csv when a run completes)
+*.partial
+
+# Scratch test runs
+.smoke/

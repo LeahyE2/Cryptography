@@ -1,0 +1,5 @@
+# Everything my_project.py needs (the spec: "nothing beyond pyca/cryptography and
+# Python's standard library"). Pinned so that both environments run the same version,
+# as the spec requires. Install into a virtual environment (Lab 2, Section 1):
+#     python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+cryptography==50.0.2

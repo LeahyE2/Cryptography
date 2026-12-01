@@ -1,0 +1,4 @@
+# Only analyse_results.py (tables and plots) needs this. The spec: "for the tables and
+# plots you may use any tools you like". Not needed in the second environment if you
+# copy its raw.csv back and analyse it on your usual machine.
+matplotlib==3.11.2

@@ -1,0 +1,20 @@
+{
+  "cpu_model": "Intel(R) Core(TM) i7-8565U CPU @ 1.80GHz",
+  "architecture": "x86_64",
+  "physical_cores": 4,
+  "logical_cpus": 8,
+  "memory_bytes": 8028368896,
+  "memory": "7.5 GiB",
+  "os": "Linux Mint 22.3 (Linux kernel 7.0.0-44-generic)",
+  "virtualisation": "none (not a virtual machine)",
+  "power": "AC: mains power disconnected; BAT0: battery discharging, 94% charged",
+  "python": "CPython 3.12.3",
+  "cryptography": "50.0.2",
+  "openssl": "OpenSSL 4.0.3 29 Sep 2026",
+  "in_virtual_environment": true,
+  "started": "2026-12-01T09:06:15+00:00",
+  "cpu_frequency_governor": "powersave (balance_power)",
+  "finished": "2026-12-01T09:13:32+00:00",
+  "duration_seconds": 436.8,
+  "raw_csv_rows": 8063
+}
