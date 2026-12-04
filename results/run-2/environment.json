@@ -1,0 +1,20 @@
+{
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "architecture": "x86_64",
+  "physical_cores": 1,
+  "logical_cpus": 2,
+  "memory_bytes": 8327024640,
+  "memory": "7.8 GiB",
+  "os": "Ubuntu 24.04.5 LTS (Linux kernel 6.8.0-1070-azure)",
+  "virtualisation": "docker",
+  "power": "no mains/battery information (desktop or virtual machine?)",
+  "python": "CPython 3.14.2",
+  "cryptography": "50.0.2",
+  "openssl": "OpenSSL 4.0.3 29 Sep 2026",
+  "in_virtual_environment": true,
+  "started": "2026-12-04T10:17:31+00:00",
+  "cpu_frequency_governor": "schedutil",
+  "finished": "2026-12-04T10:23:00+00:00",
+  "duration_seconds": 329.2,
+  "raw_csv_rows": 8063
+}
