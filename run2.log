@@ -1,0 +1,94 @@
+nohup: ignoring input
+CryptoBench: writing results/run-2/raw.csv
+  CPython 3.14.2, pyca/cryptography 50.0.2, OpenSSL 4.0.3 29 Sep 2026
+  CPU: INTEL(R) XEON(R) PLATINUM 8573C (x86_64), 1 cores, 2 logical CPUs, 7.8 GiB memory
+  OS: Ubuntu 24.04.5 LTS (Linux kernel 6.8.0-1070-azure)
+  Virtualisation: docker; power: no mains/battery information (desktop or virtual machine?)
+  Close other programs and leave the machine alone until the run finishes.
+
+[ 1/83  0.0 min] kem       RSA-OAEP-3072     keygen                x21   median    157.5697 ms
+[ 2/83  0.1 min] kem       RSA-OAEP-3072     encapsulate           x101  median      0.0484 ms
+[ 3/83  0.1 min] kem       RSA-OAEP-3072     decapsulate           x101  median      0.9443 ms
+[ 4/83  0.1 min] kem       RSA-OAEP-7680     keygen                x21   median   7430.3044 ms
+[ 5/83  3.0 min] kem       RSA-OAEP-7680     encapsulate           x101  median      0.2581 ms
+[ 6/83  3.0 min] kem       RSA-OAEP-7680     decapsulate           x101  median     41.4019 ms
+[ 7/83  3.1 min] kem       ECDH-P-256        keygen                x101  median      0.0196 ms
+[ 8/83  3.1 min] kem       ECDH-P-256        encapsulate           x101  median      0.1236 ms
+[ 9/83  3.1 min] kem       ECDH-P-256        decapsulate           x101  median      0.1037 ms
+[10/83  3.1 min] kem       ECDH-P-384        keygen                x101  median      0.2515 ms
+[11/83  3.1 min] kem       ECDH-P-384        encapsulate           x101  median      0.4569 ms
+[12/83  3.1 min] kem       ECDH-P-384        decapsulate           x101  median      0.3204 ms
+[13/83  3.1 min] kem       ECDH-P-521        keygen                x101  median      0.1354 ms
+[14/83  3.1 min] kem       ECDH-P-521        encapsulate           x101  median      0.4989 ms
+[15/83  3.1 min] kem       ECDH-P-521        decapsulate           x101  median      0.3318 ms
+[16/83  3.1 min] kem       X25519            keygen                x101  median      0.0405 ms
+[17/83  3.1 min] kem       X25519            encapsulate           x101  median      0.0922 ms
+[18/83  3.1 min] kem       X25519            decapsulate           x101  median      0.0456 ms
+[19/83  3.1 min] kem       ML-KEM-768        keygen                x101  median      0.0939 ms
+[20/83  3.1 min] kem       ML-KEM-768        encapsulate           x101  median      0.0218 ms
+[21/83  3.1 min] kem       ML-KEM-768        decapsulate           x101  median      0.0491 ms
+[22/83  3.1 min] kem       ML-KEM-1024       keygen                x101  median      0.1324 ms
+[23/83  3.1 min] kem       ML-KEM-1024       encapsulate           x101  median      0.0298 ms
+[24/83  3.1 min] kem       ML-KEM-1024       decapsulate           x101  median      0.0448 ms
+[25/83  3.1 min] signature RSA-PSS-3072      keygen                x21   median    125.6682 ms
+[26/83  3.1 min] signature RSA-PSS-3072      sign                  x101  median      0.9423 ms
+[27/83  3.1 min] signature RSA-PSS-3072      verify                x101  median      0.0508 ms
+[28/83  3.1 min] signature RSA-PSS-7680      keygen                x21   median   5086.1248 ms
+[29/83  5.4 min] signature RSA-PSS-7680      sign                  x101  median     41.4568 ms
+[30/83  5.5 min] signature RSA-PSS-7680      verify                x101  median      0.2637 ms
+[31/83  5.5 min] signature ECDSA-P-256       keygen                x101  median      0.0162 ms
+[32/83  5.5 min] signature ECDSA-P-256       sign                  x101  median      0.0313 ms
+[33/83  5.5 min] signature ECDSA-P-256       verify                x101  median      0.1039 ms
+[34/83  5.5 min] signature ECDSA-P-384       keygen                x101  median      0.2396 ms
+[35/83  5.5 min] signature ECDSA-P-384       sign                  x101  median      0.1852 ms
+[36/83  5.5 min] signature ECDSA-P-384       verify                x101  median      0.3944 ms
+[37/83  5.5 min] signature ECDSA-P-521       keygen                x101  median      0.1344 ms
+[38/83  5.5 min] signature ECDSA-P-521       sign                  x101  median      0.2494 ms
+[39/83  5.5 min] signature ECDSA-P-521       verify                x101  median      0.4736 ms
+[40/83  5.5 min] signature Ed25519           keygen                x101  median      0.0471 ms
+[41/83  5.5 min] signature Ed25519           sign                  x101  median      0.0459 ms
+[42/83  5.5 min] signature Ed25519           verify                x101  median      0.1110 ms
+[43/83  5.5 min] signature ML-DSA-44         keygen                x101  median      0.1281 ms
+[44/83  5.5 min] signature ML-DSA-44         sign                  x101  median      0.4983 ms
+[45/83  5.5 min] signature ML-DSA-44         verify                x101  median      0.1542 ms
+[46/83  5.5 min] signature ML-DSA-65         keygen                x101  median      0.2860 ms
+[47/83  5.5 min] signature ML-DSA-65         sign                  x101  median      0.7604 ms
+[48/83  5.5 min] signature ML-DSA-65         verify                x101  median      0.1758 ms
+[49/83  5.5 min] signature ML-DSA-87         keygen                x101  median      0.2578 ms
+[50/83  5.5 min] signature ML-DSA-87         sign                  x101  median      1.0992 ms
+[51/83  5.5 min] signature ML-DSA-87         verify                x101  median      0.2858 ms
+[52/83  5.5 min] aead      AES-128-GCM       encrypt          64 B x101  median      0.0011 ms
+[53/83  5.5 min] aead      AES-128-GCM       decrypt          64 B x101  median      0.0010 ms
+[54/83  5.5 min] aead      AES-128-GCM       encrypt        1024 B x101  median      0.0014 ms
+[55/83  5.5 min] aead      AES-128-GCM       decrypt        1024 B x101  median      0.0012 ms
+[56/83  5.5 min] aead      AES-128-GCM       encrypt       16384 B x101  median      0.0027 ms
+[57/83  5.5 min] aead      AES-128-GCM       decrypt       16384 B x101  median      0.0026 ms
+[58/83  5.5 min] aead      AES-128-GCM       encrypt     1048576 B x101  median      0.1077 ms
+[59/83  5.5 min] aead      AES-128-GCM       decrypt     1048576 B x101  median      0.1123 ms
+[60/83  5.5 min] aead      AES-256-GCM       encrypt          64 B x101  median      0.0011 ms
+[61/83  5.5 min] aead      AES-256-GCM       decrypt          64 B x101  median      0.0010 ms
+[62/83  5.5 min] aead      AES-256-GCM       encrypt        1024 B x101  median      0.0014 ms
+[63/83  5.5 min] aead      AES-256-GCM       decrypt        1024 B x101  median      0.0013 ms
+[64/83  5.5 min] aead      AES-256-GCM       encrypt       16384 B x101  median      0.0029 ms
+[65/83  5.5 min] aead      AES-256-GCM       decrypt       16384 B x101  median      0.0033 ms
+[66/83  5.5 min] aead      AES-256-GCM       encrypt     1048576 B x101  median      0.1291 ms
+[67/83  5.5 min] aead      AES-256-GCM       decrypt     1048576 B x101  median      0.1262 ms
+[68/83  5.5 min] aead      ChaCha20-Poly1305 encrypt          64 B x101  median      0.0017 ms
+[69/83  5.5 min] aead      ChaCha20-Poly1305 decrypt          64 B x101  median      0.0021 ms
+[70/83  5.5 min] aead      ChaCha20-Poly1305 encrypt        1024 B x101  median      0.0029 ms
+[71/83  5.5 min] aead      ChaCha20-Poly1305 decrypt        1024 B x101  median      0.0025 ms
+[72/83  5.5 min] aead      ChaCha20-Poly1305 encrypt       16384 B x101  median      0.0100 ms
+[73/83  5.5 min] aead      ChaCha20-Poly1305 decrypt       16384 B x101  median      0.0082 ms
+[74/83  5.5 min] aead      ChaCha20-Poly1305 encrypt     1048576 B x101  median      0.3831 ms
+[75/83  5.5 min] aead      ChaCha20-Poly1305 decrypt     1048576 B x101  median      0.3521 ms
+[76/83  5.5 min] aead      AES-256-GCM-SIV   encrypt          64 B x101  median      0.0024 ms
+[77/83  5.5 min] aead      AES-256-GCM-SIV   decrypt          64 B x101  median      0.0015 ms
+[78/83  5.5 min] aead      AES-256-GCM-SIV   encrypt        1024 B x101  median      0.0052 ms
+[79/83  5.5 min] aead      AES-256-GCM-SIV   decrypt        1024 B x101  median      0.0047 ms
+[80/83  5.5 min] aead      AES-256-GCM-SIV   encrypt       16384 B x101  median      0.0317 ms
+[81/83  5.5 min] aead      AES-256-GCM-SIV   decrypt       16384 B x101  median      0.0421 ms
+[82/83  5.5 min] aead      AES-256-GCM-SIV   encrypt     1048576 B x101  median      1.9937 ms
+[83/83  5.5 min] aead      AES-256-GCM-SIV   decrypt     1048576 B x101  median      2.0110 ms
+
+Wrote 8063 timed runs (83 measurements) to results/run-2/raw.csv in 5.5 minutes.
+Next: python analyse_results.py results/run-2
